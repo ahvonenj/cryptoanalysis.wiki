@@ -8,6 +8,9 @@
 - https://github.com/ahvonenj/crypto-js
 - https://github.com/brix/crypto-js
 
+## Random (number) generators
+
+- http://chancejs.com/
 
 ## Online crypto services
 
