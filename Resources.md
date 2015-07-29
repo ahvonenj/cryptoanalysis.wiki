@@ -6,6 +6,7 @@
 - http://whereswalden.com/tech/internet/javacrypt/
 - http://pajhome.org.uk/crypt/md5/scripts.html
 - https://github.com/ahvonenj/crypto-js
+- https://github.com/brix/crypto-js
 
 
 ## Online crypto services
