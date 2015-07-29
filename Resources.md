@@ -5,6 +5,7 @@
 - http://www.w3.org/TR/WebCryptoAPI/
 - http://whereswalden.com/tech/internet/javacrypt/
 - http://pajhome.org.uk/crypt/md5/scripts.html
+- https://github.com/ahvonenj/crypto-js
 
 
 ## Online crypto services
