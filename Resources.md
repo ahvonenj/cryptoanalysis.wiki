@@ -16,8 +16,7 @@
 
 ## Hash algorithms, performance
 
-- http://hashcat.net/oclhashcat/
-
+http://hashcat.net/oclhashcat/
 
 * MD4
 * MD5
