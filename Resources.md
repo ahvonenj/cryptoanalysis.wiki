@@ -17,7 +17,12 @@
 - https://asecuritysite.com/encryption/js04
 - http://aspirine.org/htpasswd_en.html
 - http://pajhome.org.uk/crypt/md5/
+- http://i-tools.org/hash
+- https://defuse.ca/checksums.htm 
 
+## Hash samples
+
+- http://www.phillips321.co.uk/2012/04/11/oclhashcat-examples-of-lots-of-different-hash-types/
 
 ## Hash algorithms, performance
 
@@ -193,6 +198,13 @@ http://hashcat.net/oclhashcat/
 * Table-Lookup
 * PRINCE
 
+## Rainbow tables
+- http://project-rainbowcrack.com/table.htm
+- https://www.freerainbowtables.com/en/tables2/
+- http://ophcrack.sourceforge.net/tables.php
+- http://rainbowtables.shmoo.com/
+- https://crackstation.net/
+- http://www.cryptohaze.com/gpurainbowtables.php
 
 ## Tutorials / best practices
 
