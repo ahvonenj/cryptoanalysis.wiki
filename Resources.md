@@ -222,3 +222,7 @@ http://hashcat.net/oclhashcat/
 
 - https://github.com/danielmiessler/SecLists
 - http://human0id.net/wordlists.html
+
+## Speeches
+
+- [DEFCON 17: Cracking 400,000 Passwords, or How to Explain to Your Roommate why Power Bill is a High](https://www.youtube.com/watch?v=0WPny7wk960)
