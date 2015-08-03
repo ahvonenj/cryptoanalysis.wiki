@@ -24,6 +24,11 @@
 
 - http://www.phillips321.co.uk/2012/04/11/oclhashcat-examples-of-lots-of-different-hash-types/
 
+## Regex hash match
+
+- MD5 : http://stackoverflow.com/questions/14300696/check-if-string-is-an-md5-hash
+- SHA1 : http://stackoverflow.com/questions/468370/a-regex-to-match-a-sha1
+
 ## Hash algorithms, performance
 
 http://hashcat.net/oclhashcat/
