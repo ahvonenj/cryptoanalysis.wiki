@@ -210,6 +210,7 @@ http://hashcat.net/oclhashcat/
 - http://rainbowtables.shmoo.com/
 - https://crackstation.net/
 - http://www.cryptohaze.com/gpurainbowtables.php
+- http://www.hashkiller.co.uk/
 
 ## Tutorials / best practices
 
