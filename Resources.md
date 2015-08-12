@@ -28,6 +28,7 @@
 
 - http://www.phillips321.co.uk/2012/04/11/oclhashcat-examples-of-lots-of-different-hash-types/
 - https://code.google.com/p/hash-identifier/source/browse/trunk/Hash_ID_v1.1/Hash_ID.py
+- http://openwall.info/wiki/john/sample-hashes
 
 ## Regex hash match
 
