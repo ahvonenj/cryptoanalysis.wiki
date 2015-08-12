@@ -20,6 +20,10 @@
 - http://i-tools.org/hash
 - https://defuse.ca/checksums.htm 
 
+## Hash Identifiers
+
+- https://code.google.com/p/hash-identifier/
+
 ## Hash samples
 
 - http://www.phillips321.co.uk/2012/04/11/oclhashcat-examples-of-lots-of-different-hash-types/
