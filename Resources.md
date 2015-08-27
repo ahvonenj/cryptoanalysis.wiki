@@ -222,7 +222,7 @@ http://hashcat.net/oclhashcat/
 
 - https://github.com/BetterCrypto/Applied-Crypto-Hardening
 - http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html
-
+- Identifying encrypted data : http://yurichev.com/blog/encrypted_DB_case_1/
 
 ## Standards
 
